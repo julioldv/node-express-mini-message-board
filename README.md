@@ -6,11 +6,13 @@ Users can view messages, submit new ones, and open individual message pages. Mes
 
 ## Live Demo
 
-The application is deployed on Render.
+The application is hosted on Render, with PostgreSQL
+provided by Neon.
 
 [View the live application](https://mini-message-board-yrj7.onrender.com/)
 
-**Note:** The demo uses a temporary database on Render's Free plan, so availability and stored data may be affected by the hosting plan's limitations.
+**Note:** The application uses free hosting plans, so
+the initial request may experience a cold start.
 
 ## Features
 
@@ -93,6 +95,10 @@ The application is deployed on Render.
 7. Open your browser at:
 
    http://localhost:3000
+
+Alternatively, the application supports a PostgreSQL
+connection string through the `DATABASE_URL` environment
+variable, which is used in production.
 
 ### Available Scripts
 
